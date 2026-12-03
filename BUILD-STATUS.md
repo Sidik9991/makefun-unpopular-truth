@@ -109,3 +109,8 @@ read the rest" — which no generic rival line contains.
 - [ ] bundle transcripts (prompt-origin handed-off, parent = main session)
 - [ ] check passes all; submit before R1 cutoff 12:45 WIB 3 Dec 2026
 - [ ] verify server status after submit; ledger "entered" + id + claim code
+
+## SUBMIT
+- Submitted run 08:36 WIB 3 Des 2026 (watch cron, main session): id 01a23992-628a-700a-a3bb-dcf5f9a75a1e, claim AF-9R90K-HHK3M-P0B15-G0K1B, stage scored, round 1, server checks all pass (verifikasi API).
+- Commit fc01419088b5da4bda3c88fceb2051ddc514ea17, repo Sidik9991/makefun-unpopular-truth, bundle sha256 1aa4830a51e7572c4f48a0e9181ca0563952395a2c0d80d0bf3bf6f1022e0b94.
+- Blind rounds: R1 cutoff 12:45 WIB 3 Des; final 21:25 WIB 3 Des.
